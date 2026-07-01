@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index">
+<title>Momentum — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
+    color: #1c1c1e; background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e5e5e7; background: #000; } }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
+  .updated { color: #8a8a8e; font-style: italic; margin: 0 0 1.5rem; }
+  a { color: #0a84ff; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Momentum — Privacy Policy</h1>
+<p class="updated">Last updated: July 1, 2026</p>
+
+<p>Momentum is a personal daily-reflection app. It is built to be calm and private. This policy explains, in plain English, what data Momentum handles and where it goes.</p>
+
+<p><strong>Short version:</strong> Your journal stays yours. Momentum has no ads, no third-party tracking, and never sells your data. Most of your data never leaves your devices and your own iCloud account.</p>
+
+<h2>What you create in the app</h2>
+<p>When you use Momentum you may create:</p>
+<ul>
+  <li><strong>Daily entries</strong> — your "win," what you learned, and the one thing you'll do tomorrow.</li>
+  <li><strong>Mood</strong> — a simple 1–5 rating attached to each day.</li>
+  <li><strong>Behaviors</strong> — optional yes/no items you define (e.g. "Moved my body") and check off.</li>
+  <li><strong>Today's Focus</strong> — your previous day's intention, resurfaced for the current day, and whether you completed or carried it forward.</li>
+  <li><strong>Monthly reflections</strong> — what you're proud of, what you improved, and what to focus on next.</li>
+</ul>
+
+<h2>Where your data is stored</h2>
+<ul>
+  <li><strong>On your device.</strong> Everything above is stored locally on your iPhone using Apple's on-device database (SwiftData).</li>
+  <li><strong>In your private iCloud.</strong> If you're signed into iCloud, your data syncs through Apple's <strong>CloudKit</strong> into <em>your own private iCloud database</em> so it's available across your devices. We do not have access to your iCloud data. Apple's handling of iCloud is governed by Apple's privacy policy. If iCloud is unavailable, Momentum simply keeps your data on the device.</li>
+</ul>
+
+<h2>Notifications</h2>
+<p>If you enable reminders, Momentum schedules <strong>local notifications</strong> on your device. These are generated entirely on-device — there is no server sending you push notifications, and no data leaves your device to power them.</p>
+
+<h2>AI-drafted reflections (optional)</h2>
+<p>Momentum can optionally draft a monthly reflection for you using Anthropic's Claude model. This only happens when you tap "Draft with AI." There are two ways it can work:</p>
+<ol>
+  <li><strong>Premium (managed).</strong> If you subscribe to Momentum Premium, your request is sent to Momentum's reflection service, which forwards the relevant month's entries to Anthropic to generate the reflection and returns the result to your app. To confirm your subscription and prevent abuse, the service receives a signed, app-specific subscription token from Apple and stores an anonymous subscription identifier together with a monthly usage count. It does not store your journal entries or the generated reflection.</li>
+  <li><strong>Your own API key (BYOK).</strong> If you paste your own Anthropic API key in Settings, it is stored only in your device's <strong>Keychain</strong>, and requests are sent <strong>directly from your device to Anthropic</strong> — no Momentum server is involved.</li>
+</ol>
+<p>In both cases, the month's entry text you chose to reflect on is sent to Anthropic to produce the reflection. Anthropic's processing of that text is governed by Anthropic's privacy policy. AI drafting is always optional; if you never use it, none of your entries are ever sent anywhere.</p>
+
+<h2>Subscriptions</h2>
+<p>Momentum Premium is sold through Apple's <strong>StoreKit</strong>. Apple processes the purchase and tells the app whether you have an active subscription. Momentum does not see or store your payment details.</p>
+
+<h2>Exporting your data</h2>
+<p>You can export your entries as CSV, plain text, or PDF. Exports are generated on your device and shared only to wherever <strong>you</strong> choose to send them (for example, Files, Mail, or Messages).</p>
+
+<h2>What Momentum does NOT do</h2>
+<ul>
+  <li><strong>No advertising.</strong> There are no ads in the app.</li>
+  <li><strong>No third-party tracking or analytics.</strong> Momentum includes no advertising or analytics SDKs.</li>
+  <li><strong>No selling your data.</strong> We never sell or rent your personal information to anyone.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Momentum is not directed at children and does not knowingly collect data from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we'll update the date above and post the new version at this URL.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy? Email us at <strong><a href="mailto:support@getlaunchpad.ai">support@getlaunchpad.ai</a></strong>.</p>
+</body>
+</html>
